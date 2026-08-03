@@ -1,0 +1,19 @@
+<svg width="48" height="48" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_40007770_104346)">
+<circle cx="22.0006" cy="22.4293" r="22.2857" fill="url(#paint0_linear_40007770_104346)" fill-opacity="0.15"/>
+<path d="M18.2617 30.8154V36.5297" stroke="#0057C2" stroke-width="2.14286" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M29.6895 22.2441V36.5299" stroke="#0057C2" stroke-width="2.14286" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M43.9757 40.8154H15.4043" stroke="#0057C2" stroke-width="2.14286" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M41.1191 27.958V36.5294" stroke="#0057C2" stroke-width="2.14286" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M20.5473 21.9583C20.026 21.2644 19.1962 20.8156 18.2614 20.8156C16.6835 20.8156 15.4043 22.0948 15.4043 23.6727C15.4043 25.2507 16.6835 26.5299 18.2614 26.5299C19.8394 26.5299 21.1186 25.2507 21.1186 23.6727C21.1186 23.0295 20.906 22.4359 20.5473 21.9583ZM20.5473 21.9583L27.4042 16.8157M27.4042 16.8157C27.9254 17.5096 28.7553 17.9584 29.69 17.9584C30.8086 17.9584 31.777 17.3157 32.246 16.3793M27.4042 16.8157C27.0454 16.3381 26.8329 15.7445 26.8329 15.1013C26.8329 13.5233 28.112 12.2441 29.69 12.2441C31.268 12.2441 32.5472 13.5233 32.5472 15.1013C32.5472 15.5607 32.4387 15.9948 32.246 16.3793M32.246 16.3793L38.5626 19.5375M38.5626 19.5375C38.3699 19.9221 38.2614 20.3562 38.2614 20.8156C38.2614 22.3935 39.5406 23.6727 41.1186 23.6727C42.6966 23.6727 43.9757 22.3935 43.9757 20.8156C43.9757 19.2376 42.6966 17.9584 41.1186 17.9584C40 17.9584 39.0316 18.6012 38.5626 19.5375Z" stroke="#1F95FF" stroke-width="2.14286"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_40007770_104346" x1="8.71484" y1="4.0007" x2="33.572" y2="39.1436" gradientUnits="userSpaceOnUse">
+<stop stop-color="#00CCE2"/>
+<stop offset="1" stop-color="#00CCE2" stop-opacity="0"/>
+</linearGradient>
+<clipPath id="clip0_40007770_104346">
+<rect width="48" height="48" fill="white"/>
+</clipPath>
+</defs>
+</svg>

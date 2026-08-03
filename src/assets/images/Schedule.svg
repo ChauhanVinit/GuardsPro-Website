@@ -1,0 +1,18 @@
+<svg width="57" height="56" viewBox="0 0 57 56" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_40006086_44701)">
+<circle cx="26.5" cy="26.4956" r="26" fill="url(#paint0_linear_40006086_44701)" fill-opacity="0.15"/>
+<path d="M41.8053 14.2782V20.9449M28.4719 14.2782V20.9449" stroke="#0057C2" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M36.8053 17.6115H33.472C27.1866 17.6115 24.0439 17.6114 22.0913 19.5641C20.1387 21.5167 20.1387 24.6594 20.1387 30.9448V34.2781C20.1387 40.5634 20.1387 43.7063 22.0913 45.6588C24.0439 47.6114 27.1866 47.6114 33.472 47.6114H36.8053C43.0907 47.6114 46.2335 47.6114 48.186 45.6588C50.1387 43.7063 50.1387 40.5634 50.1387 34.2781V30.9448C50.1387 24.6594 50.1387 21.5167 48.186 19.5641C46.2335 17.6114 43.0907 17.6115 36.8053 17.6115Z" stroke="#0057C2" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M20.1387 27.6115H50.1387" stroke="#0057C2" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M35.1311 34.2782H35.1461M35.1311 40.9449H35.1461M41.7903 34.2782H41.8053M28.4719 34.2782H28.4869M28.4719 40.9449H28.4869" stroke="#1F95FF" stroke-width="3.33333" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_40006086_44701" x1="11" y1="4.99561" x2="40" y2="45.9956" gradientUnits="userSpaceOnUse">
+<stop stop-color="#00CCE2"/>
+<stop offset="1" stop-color="#00CCE2" stop-opacity="0"/>
+</linearGradient>
+<clipPath id="clip0_40006086_44701">
+<rect width="56" height="56" fill="white" transform="translate(0.5 -0.00439453)"/>
+</clipPath>
+</defs>
+</svg>

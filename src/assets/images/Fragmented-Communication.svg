@@ -1,0 +1,5 @@
+<svg width="256" height="192" viewBox="0 0 256 192" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M64 64H192" stroke="#E2E8F0" stroke-width="2" stroke-dasharray="4 4"/>
+<path d="M64 64L128 128" stroke="#E2E8F0" stroke-width="2" stroke-dasharray="4 4"/>
+<path d="M192 64L128 128" stroke="#E2E8F0" stroke-width="2" stroke-dasharray="4 4"/>
+</svg>

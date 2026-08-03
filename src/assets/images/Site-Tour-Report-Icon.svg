@@ -1,0 +1,19 @@
+<svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_40007291_43625)">
+<circle cx="14.9978" cy="15.2868" r="14.8571" fill="url(#paint0_linear_40007291_43625)" fill-opacity="0.15"/>
+<path d="M12.6562 24.5703V28.5703" stroke="#0057C2" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M20.6562 18.5703V28.5703" stroke="#0057C2" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M30.6562 31.5703H10.6562" stroke="#0057C2" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M28.6562 22.5703V28.5703" stroke="#0057C2" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M14.2563 18.3702C13.8915 17.8845 13.3105 17.5703 12.6562 17.5703C11.5517 17.5703 10.6562 18.4657 10.6562 19.5703C10.6562 20.6749 11.5517 21.5703 12.6562 21.5703C13.7608 21.5703 14.6562 20.6749 14.6562 19.5703C14.6562 19.12 14.5075 18.7045 14.2563 18.3702ZM14.2563 18.3702L19.0562 14.7704M19.0562 14.7704C19.4211 15.2561 20.002 15.5703 20.6562 15.5703C21.4392 15.5703 22.1171 15.1204 22.4454 14.4649M19.0562 14.7704C18.8051 14.4361 18.6562 14.0206 18.6562 13.5703C18.6562 12.4657 19.5517 11.5703 20.6562 11.5703C21.7608 11.5703 22.6562 12.4657 22.6562 13.5703C22.6562 13.8919 22.5803 14.1957 22.4454 14.4649M22.4454 14.4649L26.8671 16.6757M26.8671 16.6757C26.7322 16.9449 26.6562 17.2487 26.6562 17.5703C26.6562 18.6749 27.5517 19.5703 28.6562 19.5703C29.7608 19.5703 30.6562 18.6749 30.6562 17.5703C30.6562 16.4657 29.7608 15.5703 28.6562 15.5703C27.8733 15.5703 27.1954 16.0203 26.8671 16.6757Z" stroke="#0057C2" stroke-width="1.5"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_40007291_43625" x1="6.14062" y1="3.00112" x2="22.7121" y2="26.4297" gradientUnits="userSpaceOnUse">
+<stop stop-color="#4EBBFF"/>
+<stop offset="1" stop-color="#00CCE2" stop-opacity="0"/>
+</linearGradient>
+<clipPath id="clip0_40007291_43625">
+<rect width="32" height="32" fill="white"/>
+</clipPath>
+</defs>
+</svg>

@@ -1,0 +1,835 @@
+@import "tailwindcss";
+
+@theme {
+    --color-brand: #0057C2;
+    --color-primary: #0C2459;
+    --color-success: #009933;
+    --color-warning: #F79009;
+    --color-dark: #1A1A1A;
+    --color-gray: #333333;
+    --color-gray-light: #666666;
+    --color-border: #1D1313;
+    --color-stroke: #8F9AB3;
+    --color-line: #2F3958;
+    --color-slice: #E8EEFB;
+    --color-gradient: rgba(112, 234, 234, 0.2);
+    --breakpoint-xs: 480px;
+    --breakpoint-sm: 640px;
+    --breakpoint-md: 960px;
+    --breakpoint-lg: 1160px;
+    --breakpoint-xl: 1300px;
+    --breakpoint-2xl: 1560px;
+}
+
+body {
+overflow-y: scroll;
+font-family: var(--font-figtree), sans-serif;
+}
+
+/* ============================= /
+/ Custom Scrollbar (VISIBLE) /
+/ ============================= */
+
+/* Chrome, Edge, Safari */
+html::-webkit-scrollbar {
+width: 8px;
+}
+
+html::-webkit-scrollbar-track {
+background: #f1f1f1;
+border-radius: 10px;
+}
+
+html::-webkit-scrollbar-thumb {
+background: #2944CC;
+border-radius: 10px;
+transition: background 0.3s;
+}
+
+html::-webkit-scrollbar-thumb {
+background: #1F3399;
+}
+
+/* Firefox */
+html {
+scrollbar-width: thin;
+scrollbar-color: #2944CC #f1f1f1;
+}
+
+/* ============================= /
+/ OPTIONAL: Floating Indicator /
+/ ============================= */
+.custom-scrollbar {
+position: fixed;
+right: 6px;
+top: 2%;
+width: 4px;
+height: 40px;
+background: #2944CC;
+border-radius: 10px;
+z-index: 9999;
+transition: background 0.3s;
+}
+
+.scrolled .custom-scrollbar {
+background: #1F3399;
+}
+
+/* Existing styles */
+.testimonial-slider .splide__track {
+overflow: visible;
+}
+
+.testimonial-slider .splide__track {
+  overflow: visible;
+}
+
+.testimonial-slider .splide__list {
+  align-items: stretch;
+}
+
+.sofia-sans {
+    font-family: var(--font-sofia-sans);
+}
+
+.jakarta-sans {
+    font-family: var(--font-plus-jakarta-sans);
+}
+
+.hero-section {
+    background: linear-gradient(to bottom right, #273172, #0051B5, #002473);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+
+video {
+  background: transparent !important;
+}
+
+video::-webkit-media-controls {
+  display: none !important;
+}
+
+/* Fix white layer issue */
+video {
+  mix-blend-mode: multiply;
+}
+
+
+#termsfeed_pc1_sticky_element_open {
+  display: none !important;
+}
+:root {
+  --tfpc-bg: #1d1d1d;
+  --tfpc-text: #f5f5f5;
+  --tfpc-muted: #a6a6a6;
+  --tfpc-muted-2: #777;
+  --tfpc-button-bg: #2a2a2a;
+  --tfpc-button-text: #f4f4f4;
+  --tfpc-primary-bg: #f4f2ed;
+  --tfpc-primary-text: #111;
+  --tfpc-toggle-bg: #111;
+  --tfpc-toggle-dot: #f5f5f5;
+}
+
+#termsfeed-pc1-notice-banner,
+#termsfeed-pc1-notice-banner * {
+  box-sizing: border-box !important;
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif !important;
+}
+
+/* Root */
+#termsfeed-pc1-notice-banner {
+  position: fixed !important;
+  left: auto !important;
+  right: 10px !important;
+  bottom: 10px !important;
+  top: auto !important;
+
+  width: 452px !important;
+  max-width: calc(100vw - 24px) !important;
+
+  margin: 0 !important;
+  padding: 0 !important;
+
+  background: transparent !important;
+  border: 0 !important;
+  border-radius: 0 !important;
+  transform: none !important;
+
+  z-index: 999999 !important;
+}
+
+/* Kill TermsFeed overlay behavior (floating card, not a modal) */
+#termsfeed-pc1-notice-banner .termsfeed-pc1-notice-banner-overlay {
+  display: none !important;
+}
+
+#termsfeed-pc1-notice-banner .termsfeed-pc1-notice-banner-layout {
+  position: static !important;
+  display: block !important;
+
+  width: 100% !important;
+  max-width: none !important;
+  min-width: 0 !important;
+  height: auto !important;
+  min-height: 0 !important;
+
+  margin: 0 !important;
+  padding: 0 !important;
+
+  background: transparent !important;
+  transform: none !important;
+}
+
+/* Card */
+#termsfeed-pc1-notice-banner .termsfeed-pc1-notice-banner-inner {
+  width: 100% !important;
+  max-width: none !important;
+
+  margin: 0 !important;
+  padding: 22px 24px 20px !important;
+
+  background: #ffffff !important;
+  color: #1A1A1A !important;
+
+  border: 0 !important;
+  border-radius: 24px !important;
+  box-shadow: 0 20px 55px rgba(0, 0, 0, 0.38) !important;
+
+  display: block;
+}
+
+#termsfeed-pc1-notice-banner a {
+  background: none !important;
+  color: #2944CC !important;
+  text-decoration: underline !important;
+}
+
+/* Hide original site details */
+#termsfeed-pc1-notice-banner .termsfeed-pc1-notice-banner-header,
+#termsfeed-pc1-notice-banner .termsfeed-pc1-notice-banner-content-youcanchange,
+#termsfeed-pc1-notice-banner .termsfeed-pc1-notice-banner-content-dnsmpi {
+  display: none !important;
+}
+
+#termsfeed-pc1-notice-banner .termsfeed-pc1-notice-banner-content {
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+/* Title */
+#termsfeed-pc1-notice-banner .termsfeed-pc1-notice-banner-content-weusecookies-title {
+  display: block !important;   /* TermsFeed hides this by default — force it on */
+  margin: 0 0 12px !important;
+  padding: 0 !important;
+
+  color: #1A1A1A !important;
+
+  font-size: 22px !important;
+  line-height: 1.15 !important;
+  font-weight: 700 !important;
+  letter-spacing: -0.02em !important;
+}
+
+/* Intro text */
+#termsfeed-pc1-notice-banner .termsfeed-pc1-notice-banner-content-weusecookies-text {
+  margin: 0 0 22px !important;
+  padding: 0 !important;
+
+  color: #1A1A1A !important;
+
+  font-size: 15px !important;
+  line-height: 1.45 !important;
+  font-weight: 400 !important;
+}
+
+#termsfeed-pc1-notice-banner .termsfeed-pc1-notice-banner-content-weusecookies-text-purposes {
+  color: inherit !important;
+}
+
+/* Footer */
+#termsfeed-pc1-notice-banner .termsfeed-pc1-notice-banner-footer {
+  margin: 10px 0 0 0 !important;
+  padding: 0 !important;
+  background: transparent !important;
+  border: 0 !important;
+}
+
+/* Button row */
+#termsfeed-pc1-notice-banner .termsfeed-pc1-notice-banner-buttons {
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: center !important;
+  gap: 12px !important;
+
+  width: 100% !important;
+
+  margin: 0 !important;
+  padding: 0 !important;
+
+  background: transparent !important;
+  text-align: center;
+}
+
+/* All footer buttons */
+#termsfeed-pc1-notice-banner .termsfeed-pc1-notice-banner-buttons button {
+  flex: 1 1 0 !important;
+
+  width: auto !important;
+  min-width: 0 !important;
+  height: 40px !important;
+  min-height: 40px !important;
+
+  margin: 0 !important;
+  padding: 0 16px !important;
+
+  border: 0 !important;
+  border-radius: 999px !important;
+  outline: 0 !important;
+
+  background: var(--tfpc-button-bg) !important;
+  color: var(--tfpc-button-text) !important;
+
+  font-size: 16px !important;
+  line-height: 1 !important;
+  font-weight: 700 !important;
+  white-space: nowrap !important;
+
+  cursor: pointer !important;
+  box-shadow: none !important;
+}
+
+/* Accept all — light/cream primary */
+#termsfeed-pc1-notice-banner #termsfeed_privacy_consent_banner_button_accept_all {
+  background: var(--tfpc-primary-bg) !important;
+  color: var(--tfpc-primary-text) !important;
+}
+
+/* Hide original close button (JS uses a separate Customize button) */
+#termsfeed-pc1-notice-banner #termsfeed_privacy_consent_banner_button_close {
+  display: none !important;
+}
+
+/* First layer: hide vendor toggles and save button until "Customize" */
+#termsfeed-pc1-notice-banner:not(.tfpc-preferences-open)
+  .termsfeed-pc1-notice-banner-content-vendors {
+  display: none !important;
+}
+#termsfeed-pc1-notice-banner:not(.tfpc-preferences-open)
+  #termsfeed_privacy_consent_notice_banner_save_preferences_button {
+  display: none !important;
+}
+
+/* =========================================================
+   Preferences layer (compact, inside the banner)
+========================================================= */
+#termsfeed-pc1-notice-banner.tfpc-preferences-open {
+  width: 376px !important;
+  max-width: calc(100vw - 32px) !important;
+}
+#termsfeed-pc1-notice-banner.tfpc-preferences-open
+  .termsfeed-pc1-notice-banner-inner {
+  padding: 22px 22px 18px !important;
+}
+#termsfeed-pc1-notice-banner.tfpc-preferences-open
+  .termsfeed-pc1-notice-banner-content-weusecookies-title {
+  font-size: 20px !important;
+  margin-bottom: 8px !important;
+}
+#termsfeed-pc1-notice-banner.tfpc-preferences-open
+  .termsfeed-pc1-notice-banner-content-weusecookies-text {
+  font-size: 14px !important;
+  line-height: 1.45 !important;
+  margin-bottom: 20px !important;
+}
+
+/* Vendor list */
+#termsfeed-pc1-notice-banner.tfpc-preferences-open
+  .termsfeed-pc1-notice-banner-content-vendors {
+  display: block !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  background: transparent !important;
+  border: 0 !important;
+}
+#termsfeed-pc1-notice-banner.tfpc-preferences-open
+  .termsfeed-pc1-notice-banner-content-vendors-type {
+  margin: 0 !important;
+  padding: 0 !important;
+  background: transparent !important;
+  border: 0 !important;
+}
+#termsfeed-pc1-notice-banner.tfpc-preferences-open
+  .termsfeed-pc1-notice-banner-content-vendors-type-inner,
+#termsfeed-pc1-notice-banner.tfpc-preferences-open
+  .termsfeed-pc1-notice-banner-content-vendors-type-toggler {
+  margin: 0 !important;
+  padding: 0 !important;
+  background: transparent !important;
+  border: 0 !important;
+  outline: none !important;
+}
+
+/* Toggle label becomes the row grid */
+#termsfeed-pc1-notice-banner.tfpc-preferences-open .custom-toggle {
+  display: grid !important;
+  grid-template-columns: 1fr auto !important;
+  grid-template-areas:
+    "label toggle"
+    "description toggle" !important;
+  column-gap: 16px !important;
+  row-gap: 6px !important;
+
+  width: 100% !important;
+  margin: 0 !important;
+  padding: 15px 12px !important;
+
+  background: transparent !important;
+  border: 0 !important;
+  cursor: pointer !important;
+  outline: none !important;
+}
+#termsfeed-pc1-notice-banner.tfpc-preferences-open .custom-toggle-label {
+  display: contents !important;
+}
+#termsfeed-pc1-notice-banner.tfpc-preferences-open
+  .custom-toggle-label-property-name {
+  grid-area: label !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  color: #1A1A1A !important;
+  font-size: 13px !important;
+  line-height: 1.25 !important;
+  font-weight: 700 !important;
+}
+/* Hide ✓ / × status text */
+#termsfeed-pc1-notice-banner.tfpc-preferences-open
+  .custom-toggle-label-status-text {
+  display: none !important;
+}
+/* Description injected by JS */
+#termsfeed-pc1-notice-banner.tfpc-preferences-open .tfpc-vendor-description {
+  grid-area: description !important;
+  display: block !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  color: #1A1A1A !important;
+  font-size: 13px !important;
+  line-height: 1.4 !important;
+  font-weight: 400 !important;
+}
+
+/* Switch wrapper */
+#termsfeed-pc1-notice-banner.tfpc-preferences-open .custom-toggle-input {
+  grid-area: toggle !important;
+  align-self: start !important;
+  display: block !important;
+  width: 24px !important;
+  height: 14px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  position: relative !important;
+}
+#termsfeed-pc1-notice-banner.tfpc-preferences-open .custom-toggle-input-tag {
+  position: absolute !important;
+  opacity: 0 !important;
+  pointer-events: none !important;
+}
+#termsfeed-pc1-notice-banner.tfpc-preferences-open .custom-toggle-slider {
+  position: relative !important;
+  display: block !important;
+  width: 24px !important;
+  height: 14px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  background: #2944CC !important;
+  border: 0 !important;
+  border-radius: 999px !important;
+  box-shadow: none !important;
+}
+#termsfeed-pc1-notice-banner.tfpc-preferences-open .custom-toggle-slider::before {
+  content: "" !important;
+  position: absolute !important;
+  top: 3px !important;
+  left: 3px !important;
+  width: 8px !important;
+  height: 8px !important;
+  border-radius: 50% !important;
+  background: var(--tfpc-toggle-dot) !important;
+  transform: translateX(0) !important;
+  transition: transform 0.2s ease !important;
+}
+#termsfeed-pc1-notice-banner.tfpc-preferences-open
+  .custom-toggle-input-tag:checked + .custom-toggle-slider::before {
+  transform: translateX(10px) !important;
+}
+/* Disabled (e.g. essential) — greyed */
+#termsfeed-pc1-notice-banner.tfpc-preferences-open .custom-toggle.disabled,
+#termsfeed-pc1-notice-banner.tfpc-preferences-open
+  .custom-toggle:has(.custom-toggle-input-tag:disabled:not(:checked)) {
+  opacity: 0.55 !important;
+}
+
+/* Preferences footer: only Save Preferences */
+#termsfeed-pc1-notice-banner.tfpc-preferences-open
+  .termsfeed-pc1-notice-banner-buttons {
+  display: block !important;
+  margin-top: 14px !important;
+}
+#termsfeed-pc1-notice-banner.tfpc-preferences-open
+  #termsfeed_privacy_consent_banner_button_accept_all,
+#termsfeed-pc1-notice-banner.tfpc-preferences-open
+  #termsfeed_privacy_consent_banner_button_reject_all,
+#termsfeed-pc1-notice-banner.tfpc-preferences-open
+  #termsfeed_privacy_consent_banner_button_close,
+#termsfeed-pc1-notice-banner.tfpc-preferences-open
+  #termsfeed_privacy_consent_banner_button_customize {
+  display: none !important;
+}
+#termsfeed-pc1-notice-banner.tfpc-preferences-open
+  #termsfeed_privacy_consent_notice_banner_save_preferences_button {
+  display: block !important;
+  width: 100% !important;
+  height: 36px !important;
+  min-height: 36px !important;
+  margin: 0 !important;
+  padding: 0 20px !important;
+  border: 0 !important;
+  border-radius: 999px !important;
+  background: var(--tfpc-primary-bg) !important;
+  color: var(--tfpc-primary-text) !important;
+  font-size: 15px !important;
+  line-height: 1 !important;
+  font-weight: 600 !important;
+}
+
+/* =========================================================
+   2ND LAYER — STANDALONE PREFERENCES CENTER (DARK)
+   Opens from the floating "Privacy Preferences" tab, a
+   "Do Not Sell" link, or for returning visitors. It is a
+   SEPARATE element from the banner, so it needs its own
+   dark styling (otherwise it shows TermsFeed's default).
+========================================================= */
+#termsfeed-pc1-preferences-center,
+#termsfeed-pc1-preferences-center * {
+  box-sizing: border-box !important;
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif !important;
+}
+
+/* Dimmed backdrop */
+#termsfeed-pc1-preferences-center .termsfeed-pc1-preferences-center-overlay {
+  background: rgba(0, 0, 0, 0.6) !important;
+  opacity: 1 !important;
+}
+
+/* Centre the card in the viewport */
+#termsfeed-pc1-preferences-center .termsfeed-pc1-preferences-center-layout {
+  position: relative !important;
+  width: min(480px, 94vw) !important;
+  max-width: 480px !important;
+  height: 100vh !important;
+  margin: 0 auto !important;
+  padding: 16px !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  overflow: visible !important;
+  background: transparent !important;
+}
+
+/* Dark card */
+#termsfeed-pc1-preferences-center .termsfeed-pc1-preferences-center-inner {
+  width: 100% !important;
+  max-height: 88vh !important;
+  display: flex !important;
+  flex-direction: column !important;
+  overflow: hidden !important;
+  background: var(--tfpc-bg) !important;
+  color: var(--tfpc-text) !important;
+  border-radius: 20px !important;
+  box-shadow: 0 24px 60px rgba(0, 0, 0, 0.55) !important;
+}
+
+/* Header */
+#termsfeed-pc1-preferences-center .termsfeed-pc1-preferences-center-header {
+  flex: 0 0 auto !important;
+  align-items: flex-start !important;
+  justify-content: space-between !important;
+  padding: 20px 22px 14px !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08) !important;
+}
+#termsfeed-pc1-preferences-center .termsfeed-pc1-preferences-center-sitedetails {
+  color: var(--tfpc-text) !important;
+  font-weight: 700 !important;
+  font-size: 16px !important;
+}
+#termsfeed-pc1-preferences-center .termsfeed-pc1-preferences-center-header-exit-button {
+  background: transparent !important;
+  color: var(--tfpc-muted) !important;
+  border: 0 !important;
+  font-size: 20px !important;
+  line-height: 1 !important;
+  cursor: pointer !important;
+}
+
+/* Scrollable content */
+#termsfeed-pc1-preferences-center .termsfeed-pc1-preferences-center-content {
+  flex: 1 1 auto !important;
+  overflow-y: auto !important;
+  padding: 16px 22px !important;
+}
+#termsfeed-pc1-preferences-center .termsfeed-pc1-preferences-center-content p {
+  color: var(--tfpc-muted) !important;
+  font-size: 14px !important;
+  line-height: 1.5 !important;
+}
+
+/* Section titles */
+#termsfeed-pc1-preferences-center .termsfeed-pc1-preferences-center-content-aboutpreferencescenter-title,
+#termsfeed-pc1-preferences-center .termsfeed-pc1-preferences-center-content-purposes-title,
+#termsfeed-pc1-preferences-center .termsfeed-pc1-preferences-center-content-vendors-title,
+#termsfeed-pc1-preferences-center .termsfeed-pc1-preferences-center-content-dnsmpi-title,
+#termsfeed-pc1-preferences-center .termsfeed-pc1-preferences-center-content-more-info-title,
+#termsfeed-pc1-preferences-center .termsfeed-pc1-preferences-center-content-consent-token-title {
+  color: var(--tfpc-text) !important;
+  font-size: 16px !important;
+  font-weight: 700 !important;
+  margin: 6px 0 8px !important;
+}
+
+/* Links */
+#termsfeed-pc1-preferences-center a {
+  color: var(--tfpc-text) !important;
+  background: none !important;
+  text-decoration: underline !important;
+}
+
+/* Separators */
+#termsfeed-pc1-preferences-center .termsfeed-pc1-section-separator {
+  background: rgba(255, 255, 255, 0.1) !important;
+  opacity: 1 !important;
+  margin: 16px 0 !important;
+}
+
+/* Vendor category rows */
+#termsfeed-pc1-preferences-center .termsfeed-pc1-preferences-center-content-vendors-category {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  gap: 12px !important;
+  padding: 4px 0 !important;
+}
+#termsfeed-pc1-preferences-center .termsfeed-pc1-preferences-center-content-vendors-category-details {
+  flex: 1 1 auto !important;
+  min-width: 0 !important;
+  width: auto !important;
+}
+#termsfeed-pc1-preferences-center .termsfeed-pc1-preferences-center-content-vendors-category-summary {
+  width: auto !important;
+  display: block !important;       /* removes the default disclosure marker */
+  list-style: none !important;
+  cursor: pointer !important;
+}
+#termsfeed-pc1-preferences-center .termsfeed-pc1-preferences-center-content-vendors-category-summary::-webkit-details-marker { display: none !important; }
+#termsfeed-pc1-preferences-center .termsfeed-pc1-preferences-center-content-vendors-category-summary::marker { content: "" !important; }
+#termsfeed-pc1-preferences-center .termsfeed-pc1-preferences-center-content-vendors-category-title {
+  color: var(--tfpc-text) !important;
+  font-size: 15px !important;
+  font-weight: 600 !important;
+}
+#termsfeed-pc1-preferences-center .termsfeed-pc1-preferences-center-content-vendors-category-description {
+  color: var(--tfpc-muted) !important;
+  font-size: 13.5px !important;
+  line-height: 1.45 !important;
+  padding-top: 6px !important;
+}
+#termsfeed-pc1-preferences-center .termsfeed-pc1-preferences-center-content-vendors-category-toggler { flex: 0 0 auto !important; }
+
+/* Toggles — dark track / cream when ON */
+#termsfeed-pc1-preferences-center .custom-toggle-label { display: none !important; }
+#termsfeed-pc1-preferences-center .custom-toggle-input {
+  position: relative !important;
+  display: inline-block !important;
+  width: 44px !important;
+  height: 24px !important;
+}
+#termsfeed-pc1-preferences-center .custom-toggle-input-tag {
+  position: absolute !important;
+  opacity: 0 !important;
+  margin: 0 !important;
+  width: 100% !important;
+  height: 100% !important;
+  cursor: pointer !important;
+}
+#termsfeed-pc1-preferences-center .custom-toggle-slider {
+  position: absolute !important;
+  inset: 0 !important;
+  cursor: pointer !important;
+  background: #3a3a3a !important;
+  border: 0 !important;
+  border-radius: 999px !important;
+  transition: background 0.2s ease !important;
+}
+#termsfeed-pc1-preferences-center .custom-toggle-slider::before {
+  content: "" !important;
+  position: absolute !important;
+  top: 3px !important;
+  left: 3px !important;
+  width: 18px !important;
+  height: 18px !important;
+  border-radius: 50% !important;
+  background: var(--tfpc-toggle-dot) !important;
+  transform: translateX(0) !important;
+  transition: transform 0.2s ease !important;
+}
+#termsfeed-pc1-preferences-center .custom-toggle-input-tag:checked + .custom-toggle-slider {
+  background: var(--tfpc-primary-bg) !important;
+}
+#termsfeed-pc1-preferences-center .custom-toggle-input-tag:checked + .custom-toggle-slider::before {
+  background: var(--tfpc-primary-text) !important;
+  transform: translateX(20px) !important;
+}
+#termsfeed-pc1-preferences-center .custom-toggle.disabled { opacity: 0.55 !important; }
+
+/* Footer docked inside the card */
+#termsfeed-pc1-preferences-center .termsfeed-pc1-preferences-center-footer {
+  position: static !important;
+  flex: 0 0 auto !important;
+  width: auto !important;
+  padding: 16px 22px !important;
+  background: var(--tfpc-bg) !important;
+  border-top: 1px solid rgba(255, 255, 255, 0.08) !important;
+}
+#termsfeed-pc1-preferences-center .termsfeed-pc1-preferences-center-footer-buttons {
+  display: flex !important;
+  flex-direction: row !important;
+  flex-wrap: wrap !important;
+  align-items: center !important;
+  gap: 10px !important;
+}
+/* All footer buttons — base = dark */
+#termsfeed-pc1-preferences-center .termsfeed-pc1-preferences-center-footer button {
+  height: 42px !important;
+  padding: 0 20px !important;
+  margin: 0 !important;
+  width: auto !important;
+  border: 0 !important;
+  border-radius: 999px !important;
+  font-size: 14px !important;
+  font-weight: 700 !important;
+  cursor: pointer !important;
+  background: var(--tfpc-button-bg) !important;
+  color: var(--tfpc-button-text) !important;
+}
+/* Primary (Save / Accept / Select all) — cream. The "button.<class>"
+   selector must out-rank the base "...-footer button" rule above. */
+#termsfeed-pc1-preferences-center .termsfeed-pc1-preferences-center-footer button.termsfeed-pc1-preferences-center-footer-saveselection-button,
+#termsfeed-pc1-preferences-center .termsfeed-pc1-preferences-center-footer button.termsfeed-pc1-preferences-center-footer-acceptall-button,
+#termsfeed-pc1-preferences-center .termsfeed-pc1-preferences-center-footer button.termsfeed-pc1-preferences-center-footer-selectall-button {
+  flex: 1 1 auto !important;
+  background: var(--tfpc-primary-bg) !important;
+  color: var(--tfpc-primary-text) !important;
+  text-align: center !important;
+}
+/* Close — quiet */
+#termsfeed-pc1-preferences-center .termsfeed-pc1-preferences-center-footer button.termsfeed-pc1-preferences-center-footer-close-button {
+  background: transparent !important;
+  color: var(--tfpc-muted) !important;
+}
+
+#termsfeed-pc1-notice-banner.tfpc-preferences-open #termsfeed_privacy_consent_notice_banner_save_preferences_button {
+  background: #2944CC !important;
+  width: 100% !important;
+  height: 36px !important;
+  min-height: 36px !important;
+  color: #FFFFFF !important;
+  border: 0 !important;
+  border-radius: 999px !important;
+  margin: 0 !important;
+  padding: 0 20px !important;
+  font-size: 15px !important;
+  font-weight: 600 !important;
+  line-height: 1 !important;
+  display: block !important;
+}
+
+#termsfeed-pc1-notice-banner.tfpc-preferences-open #termsfeed_privacy_consent_notice_banner_save_preferences_button:hover {
+  background: #1F3399 !important;
+}
+
+#termsfeed-pc1-notice-banner .termsfeed-pc1-notice-banner-buttons button {
+  background: #2944CC !important;
+  width: auto !important;
+  min-width: 0 !important;
+  height: 40px !important;
+  min-height: 40px !important;
+  color: var(--tfpc-button-text) !important;
+  white-space: nowrap !important;
+  cursor: pointer !important;
+  box-shadow: none !important;
+  border: 0 !important;
+  border-radius: 999px !important;
+  outline: 0 !important;
+  flex: 1 1 0 !important;
+  margin: 0 !important;
+  padding: 0 16px !important;
+  font-size: 16px !important;
+  font-weight: 700 !important;
+  line-height: 1 !important;
+}
+#termsfeed-pc1-notice-banner .termsfeed-pc1-notice-banner-buttons button:hover {
+  background: #1F3399 !important;
+}
+#termsfeed-pc1-notice-banner #termsfeed_privacy_consent_banner_button_accept_all {
+  border: 1px solid #dddddd !important;
+}
+#termsfeed-pc1-notice-banner #termsfeed_privacy_consent_banner_button_accept_all:hover {
+  background-color: #0C2459 !important;
+  color: #ffffff !important;
+}
+
+/* Preferences Center on small screens */
+@media (max-width: 480px) {
+  #termsfeed-pc1-preferences-center .termsfeed-pc1-preferences-center-layout {
+    width: 100% !important;
+    padding: 10px !important;
+  }
+  #termsfeed-pc1-preferences-center .termsfeed-pc1-preferences-center-inner {
+    max-height: calc(100vh - 20px) !important;
+  }
+}
+
+/* Sticky "Privacy Preferences" re-open tab — match the dark theme */
+.termsfeed-pc1-sticky-element button {
+  background: var(--tfpc-button-bg) !important;
+  color: var(--tfpc-button-text) !important;
+  border: 0 !important;
+  border-radius: 10px 10px 0 0 !important;
+  padding: 10px 16px !important;
+  font-family: Inter, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif !important;
+  font-weight: 700 !important;
+  font-size: 13px !important;
+  box-shadow: 0 -2px 12px rgba(0, 0, 0, 0.3) !important;
+  cursor: pointer !important;
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  #termsfeed-pc1-notice-banner,
+  #termsfeed-pc1-notice-banner.tfpc-preferences-open {
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+  #termsfeed-pc1-notice-banner .termsfeed-pc1-notice-banner-inner {
+    padding: 20px 20px 18px !important;
+  }
+  #termsfeed-pc1-notice-banner .termsfeed-pc1-notice-banner-buttons {
+    gap: 10px !important;
+  }
+  #termsfeed-pc1-notice-banner .termsfeed-pc1-notice-banner-buttons button {
+    padding: 0 12px !important;
+    font-size: 14px !important;
+  }
+}

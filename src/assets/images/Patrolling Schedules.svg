@@ -1,0 +1,18 @@
+<svg width="56" height="57" viewBox="0 0 56 57" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_40007401_61914)">
+<circle cx="26" cy="27.043" r="26" fill="url(#paint0_linear_40007401_61914)" fill-opacity="0.15"/>
+<path d="M48 19.877V24.877M28 19.877V24.877" stroke="#0057C2" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M35.5003 22.377H40.5003C46.7857 22.377 49.9285 22.377 51.881 24.3296C53.8337 26.2822 53.8337 29.4249 53.8337 35.7103V39.877C53.8337 46.1623 53.8337 49.3051 51.881 51.2576C49.9285 53.2103 46.7857 53.2103 40.5003 53.2103H35.5003C29.2149 53.2103 26.0722 53.2103 24.1196 51.2576C22.167 49.3051 22.167 46.1623 22.167 39.877V35.7103C22.167 29.4249 22.167 26.2822 24.1196 24.3296C26.0722 22.377 29.2149 22.377 35.5003 22.377Z" stroke="#0057C2" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M23 29.877H53" stroke="#0057C2" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M32.0723 40.7573C34.754 40.4235 36.8795 38.298 37.2133 35.6163C37.2638 35.2103 37.5905 34.877 37.9997 34.877C38.4088 34.877 38.7355 35.2103 38.786 35.6163C39.1198 38.298 41.2453 40.4235 43.927 40.7573C44.333 40.8078 44.6663 41.1345 44.6663 41.5436C44.6663 41.9528 44.333 42.2795 43.927 42.33C41.2453 42.6638 39.1198 44.7893 38.786 47.471C38.7355 47.877 38.4088 48.2103 37.9997 48.2103C37.5905 48.2103 37.2638 47.877 37.2133 47.471C36.8795 44.7893 34.754 42.6638 32.0723 42.33C31.6663 42.2795 31.333 41.9528 31.333 41.5436C31.333 41.1345 31.6663 40.8078 32.0723 40.7573Z" stroke="#1F95FF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<defs>
+<linearGradient id="paint0_linear_40007401_61914" x1="10.5" y1="5.54297" x2="39.5" y2="46.543" gradientUnits="userSpaceOnUse">
+<stop stop-color="#00CCE2"/>
+<stop offset="1" stop-color="#00CCE2" stop-opacity="0"/>
+</linearGradient>
+<clipPath id="clip0_40007401_61914">
+<rect width="56" height="56" fill="white" transform="translate(0 0.542969)"/>
+</clipPath>
+</defs>
+</svg>

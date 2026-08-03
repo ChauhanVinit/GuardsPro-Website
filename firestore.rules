@@ -1,0 +1,48 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // ── GuardsPro ──────────────────────────────────────────────
+    match /guardspro-contacts/{docId} {
+      allow read, update, delete: if false;
+      allow create: if isValidGuardsproContact();
+    }
+
+    // ── Add more projects below (copy the block above) ─────────
+    // match /plaza-protect-contacts/{docId} {
+    //   allow read, update, delete: if false;
+    //   allow create: if isValidPlazaProtectContact();
+    // }
+
+    function isValidGuardsproContact() {
+      let data = request.resource.data;
+
+      return data.keys().hasOnly([
+        'name',
+        'email',
+        'company',
+        'phone',
+        'position',
+        'message',
+        'consent',
+        'createdAt'
+      ])
+      && data.name is string
+      && data.email is string
+      && data.company is string
+      && data.phone is string
+      && data.position is string
+      && data.message is string
+      && data.consent is bool
+      && data.consent == true
+      && data.createdAt is timestamp;
+    }
+
+    // function isValidPlazaProtectContact() {
+    //   let data = request.resource.data;
+    //   return data.keys().hasOnly([ ... ])
+    //     && ...;
+    // }
+  }
+}

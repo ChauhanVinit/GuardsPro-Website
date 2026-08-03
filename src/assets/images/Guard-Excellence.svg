@@ -1,0 +1,20 @@
+<svg width="673" height="416" viewBox="0 0 673 416" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect x="0.5" y="0.5" width="672" height="415" rx="15.5" fill="white"/>
+<rect x="0.5" y="0.5" width="672" height="415" rx="15.5" stroke="#F1F5F9"/>
+<rect x="25" y="25" width="167.41" height="20" rx="4" fill="#E2E8F0"/>
+<rect x="26" y="86" width="14" height="14" rx="7" stroke="#CBD5E1" stroke-width="2"/>
+<rect x="53" y="87" width="111.61" height="12" rx="4" fill="#E2E8F0"/>
+<rect x="26" y="118" width="14" height="14" rx="7" stroke="#2563EB" stroke-width="2"/>
+<rect x="29" y="121" width="8" height="8" rx="4" fill="#2563EB"/>
+<rect x="53" y="119" width="111.61" height="12" rx="4" fill="#2563EB"/>
+<rect opacity="0.5" x="25" y="343" width="173" height="48" rx="8" fill="#F1F5F9"/>
+<rect x="255" y="34" width="179" height="126" rx="11" stroke="#F1F5F9" stroke-width="2" stroke-dasharray="6 4"/>
+<rect x="460" y="34" width="179" height="126" rx="11" stroke="#F1F5F9" stroke-width="2" stroke-dasharray="6 4"/>
+<path d="M564.379 98.625C564.965 98.625 565.434 99.1523 565.316 99.6797C564.906 102.961 563.324 105.832 561.039 107.941C560.688 108.293 560.102 108.293 559.75 107.941L550.492 98.625H564.379ZM563.441 94.875C563.5 95.4023 563.031 95.8125 562.504 95.8125H549.438V82.7461C549.438 82.2188 549.848 81.75 550.375 81.8086C557.406 82.2773 562.973 87.8438 563.441 94.875ZM546.625 98.625L555.707 107.766C556.117 108.176 556.117 108.879 555.648 109.172C553.422 110.812 550.668 111.75 547.738 111.75C540.18 111.867 533.734 105.715 533.5 98.2148C533.207 90.8906 538.539 84.7969 545.57 83.8008C546.098 83.7422 546.625 84.2109 546.625 84.7383V98.625Z" fill="#E2E8F0"/>
+<rect x="254" y="193" width="386" height="12" rx="4" fill="#F8FAFC"/>
+<rect x="254" y="217" width="400.36" height="12" rx="4" fill="#F8FAFC"/>
+<rect x="254" y="241" width="386" height="12" rx="4" fill="#F8FAFC"/>
+<rect x="254" y="285" width="325" height="32" rx="8" fill="#F1F5F9"/>
+<rect x="567.992" y="285" width="32" height="32" rx="16" fill="#F1F5F9"/>
+<rect x="607.992" y="285" width="32" height="32" rx="16" fill="#F1F5F9"/>
+</svg>
